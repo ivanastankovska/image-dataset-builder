@@ -1,0 +1,38 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Visual Studio Code
+.vscode/
+
+# Maven build output
+target/
+
+# Uploaded images and generated datasets
+uploads/
+exports/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+application-local.properties
+application-secrets.properties
+
+# Java compiled files
+*.class
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
